@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust Adventures - Explore Guyana</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <i class="fas fa-compass"></i>
+            </div>
+            <div class="loading-text">WANDERLUST</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <div class="loading-subtitle">Discovering Adventures...</div>
+        </div>
+    </div>
+    <!-- Professional Header -->
+    <header class="header-professional">
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="top-bar-container">
+                <div class="top-bar-left">
+                    <div class="top-info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+1 592 231-8618</span>
+                    </div>
+                    <div class="top-info-separator"></div>
+                    <div class="top-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>explore@wanderlustadventuresgy.com</span>
+                    </div>
+                    <div class="top-info-separator"></div>
+                    <div class="top-info-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Mon - Sat: 8:00 AM - 6:00 PM</span>
+                    </div>
+                </div>
+                <div class="top-bar-right">
+                    <div class="top-social">
+                        <a href="#" class="top-social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="top-social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="top-social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="top-social-link" aria-label="TripAdvisor">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                    </div>
+                    <div class="top-separator"></div>
+                    <div class="language-selector">
+                        <i class="fas fa-globe"></i>
+                        <select class="language-select">
+                            <option value="en">English</option>
+                            <option value="es">Español</option>
+                            <option value="fr">Français</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Main Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-compass"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">WANDERLUST</span>
+                        <span class="logo-sub">Adventures</span>
+                    </div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li class="nav-dropdown">
+                        <a href="#tours" class="nav-link">Tours <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">City Tours</a></li>
+                            <li><a href="#">Waterfall Tours</a></li>
+                            <li><a href="#">Nature Tours</a></li>
+                            <li><a href="#">River Tours</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="search-btn" aria-label="Search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <a href="#contact" class="btn-book-now">
+                        <i class="fas fa-calendar-check"></i>
+                        <span>Book Now</span>
+                    </a>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-video-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down">🏆 Award-Winning Tour Operator</div>
+            <h1 data-aos="fade-up" data-aos-delay="200">
+                <span class="hero-title-main">Discover Guyana's</span>
+                <span class="hero-title-highlight">Hidden Paradise</span>
+            </h1>
+            <p data-aos="fade-up" data-aos-delay="400">Let Us Be Your Guide To An Authentic Guyana Experience</p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="600">
+                <a href="#tours" class="btn-primary">
+                    <span>Explore Tours</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn-secondary">
+                    <i class="fas fa-phone"></i>
+                    <span>Contact Us</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-box" data-aos="fade-up" data-aos-delay="800">
+                <div class="stat-number">5+</div>
+                <div class="stat-label">Awards Won</div>
+            </div>
+            <div class="stat-box" data-aos="fade-up" data-aos-delay="900">
+                <div class="stat-number">1000+</div>
+                <div class="stat-label">Happy Travelers</div>
+            </div>
+            <div class="stat-box" data-aos="fade-up" data-aos-delay="1000">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Tour Destinations</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=800" alt="Guyana Nature">
+                        <div class="image-badge">
+                            <i class="fas fa-star"></i>
+                            <span>5 Star Rated</span>
+                        </div>
+                    </div>
+                    <div class="floating-card" data-aos="zoom-in" data-aos-delay="400">
+                        <i class="fas fa-users-between-lines"></i>
+                        <div>
+                            <div class="card-number">1000+</div>
+                            <div class="card-text">Happy Clients</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <div class="section-label">ABOUT US</div>
+                    <h2 class="section-heading">Welcome to Wanderlust Adventures</h2>
+                    <p class="about-description">Guyana is a popular tourist destination known for its natural beauty, cultural diversity, intriguing history, hospitable locals, and rich heritage.</p>
+                    <p class="about-description">We specialize in creating extraordinary and unforgettable adventures in the beautiful country of Guyana. With its pristine rainforests, stunning waterfalls, diverse wildlife, and rich cultural heritage, Guyana is a hidden gem just waiting to be explored.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Expert Guides</h4>
+                                <p>Professional local guides with extensive knowledge</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Customized Tours</h4>
+                                <p>Tailored itineraries to match your preferences</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Best Value</h4>
+                                <p>Competitive pricing with exceptional quality</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn-primary">Get Started <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="awards">
+        <div class="awards-bg">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <div class="section-label">RECOGNITION</div>
+                    <h2 class="section-heading light">Award-Winning Excellence</h2>
+                    <p class="section-subtitle">Recognized for Outstanding Service & Innovation</p>
+                </div>
+                <div class="awards-grid">
+                    <div class="award-card-new" data-aos="flip-up" data-aos-delay="100">
+                        <div class="award-year">2022</div>
+                        <div class="award-icon-wrapper">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Tourism & Hospitality</h3>
+                        <p>Excellence in Services Award</p>
+                        <div class="award-badge">Winner</div>
+                    </div>
+                    <div class="award-card-new" data-aos="flip-up" data-aos-delay="200">
+                        <div class="award-year">2022</div>
+                        <div class="award-icon-wrapper">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3>Chamber of Commerce</h3>
+                        <p>Business Excellence Award</p>
+                        <div class="award-badge">Winner</div>
+                    </div>
+                    <div class="award-card-new" data-aos="flip-up" data-aos-delay="300">
+                        <div class="award-year">2021-2022</div>
+                        <div class="award-icon-wrapper">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Guyana Tourism</h3>
+                        <p>5 Categories: Best Tour, Service, New Experience & Business of the Year</p>
+                        <div class="award-badge">5x Winner</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Section -->
+    <section id="tours" class="tours">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-label">EXPLORE</div>
+                <h2 class="section-heading">Popular Tour Packages</h2>
+                <p class="section-subtitle">Choose from our carefully curated adventures across Guyana</p>
+            </div>
+            <div class="tours-grid">
+                <div class="tour-card-new" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tour-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?w=500" alt="City Tours">
+                        <div class="tour-tag">Popular</div>
+                    </div>
+                    <div class="tour-info">
+                        <div class="tour-header">
+                            <h3>City Tours</h3>
+                            <div class="tour-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                        </div>
+                        <p>Explore the vibrant streets and cultural landmarks of Georgetown</p>
+                        <div class="tour-footer">
+                            <div class="tour-duration">
+                                <i class="far fa-clock"></i>
+                                <span>Full Day</span>
+                            </div>
+                            <a href="#" class="tour-link">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="tour-card-new" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tour-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=500" alt="Waterfall Tours">
+                        <div class="tour-tag">Best Seller</div>
+                    </div>
+                    <div class="tour-info">
+                        <div class="tour-header">
+                            <h3>Waterfall Tours</h3>
+                            <div class="tour-rating">
+                                <i class="fas fa-star"></i>
+                                <span>5.0</span>
+                            </div>
+                        </div>
+                        <p>Discover stunning waterfalls and natural wonders</p>
+                        <div class="tour-footer">
+                            <div class="tour-duration">
+                                <i class="far fa-clock"></i>
+                                <span>Full Day</span>
+                            </div>
+                            <a href="#" class="tour-link">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="tour-card-new" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tour-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500" alt="Nature Tours">
+                        <div class="tour-tag">Adventure</div>
+                    </div>
+                    <div class="tour-info">
+                        <div class="tour-header">
+                            <h3>Nature Tours</h3>
+                            <div class="tour-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                        <p>Experience pristine rainforests and diverse wildlife</p>
+                        <div class="tour-footer">
+                            <div class="tour-duration">
+                                <i class="far fa-clock"></i>
+                                <span>Half Day</span>
+                            </div>
+                            <a href="#" class="tour-link">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="tour-card-new" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tour-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500" alt="River Tours">
+                        <div class="tour-tag">Relaxing</div>
+                    </div>
+                    <div class="tour-info">
+                        <div class="tour-header">
+                            <h3>River Tours</h3>
+                            <div class="tour-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                        </div>
+                        <p>Navigate beautiful rivers and scenic waterways</p>
+                        <div class="tour-footer">
+                            <div class="tour-duration">
+                                <i class="far fa-clock"></i>
+                                <span>4 Hours</span>
+                            </div>
+                            <a href="#" class="tour-link">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="tour-card-new" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tour-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?w=500" alt="History & Culture">
+                        <div class="tour-tag">Cultural</div>
+                    </div>
+                    <div class="tour-info">
+                        <div class="tour-header">
+                            <h3>History & Culture</h3>
+                            <div class="tour-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                            </div>
+                        </div>
+                        <p>Dive into Guyana's rich cultural heritage and history</p>
+                        <div class="tour-footer">
+                            <div class="tour-duration">
+                                <i class="far fa-clock"></i>
+                                <span>Full Day</span>
+                            </div>
+                            <a href="#" class="tour-link">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="tour-card-new" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tour-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=500" alt="Rupununi Tours">
+                        <div class="tour-tag">Multi-Day</div>
+                    </div>
+                    <div class="tour-info">
+                        <div class="tour-header">
+                            <h3>Rupununi Excursions</h3>
+                            <div class="tour-rating">
+                                <i class="fas fa-star"></i>
+                                <span>5.0</span>
+                            </div>
+                        </div>
+                        <p>Adventure into the remote and beautiful Rupununi region</p>
+                        <div class="tour-footer">
+                            <div class="tour-duration">
+                                <i class="far fa-clock"></i>
+                                <span>2-3 Days</span>
+                            </div>
+                            <a href="#" class="tour-link">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-label">SERVICES</div>
+                <h2 class="section-heading">Travel & Transport Solutions</h2>
+                <p class="section-subtitle">Complete travel services tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card-new" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon-wrapper">
+                        <i class="fas fa-suitcase-rolling"></i>
+                    </div>
+                    <h3>Tour Packages</h3>
+                    <p>Customized tour packages designed for every budget and interest</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card-new" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon-wrapper">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3>Hotel Reservations</h3>
+                    <p>Comfortable accommodation arrangements at the best locations</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card-new" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon-wrapper">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Ground Transport</h3>
+                    <p>Reliable and safe transportation services throughout Guyana</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card-new" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon-wrapper">
+                        <i class="fas fa-plane-arrival"></i>
+                    </div>
+                    <h3>Airport Transfers</h3>
+                    <p>Seamless airport pickup and drop-off services 24/7</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card-new" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon-wrapper">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <h3>Car Rentals</h3>
+                    <p>Flexible car rental options with competitive rates</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card-new" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon-wrapper">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <h3>Bus Charter</h3>
+                    <p>Group transportation solutions for all occasions</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-label">MEMORIES</div>
+                <h2 class="section-heading">Photo Gallery</h2>
+                <p class="section-subtitle">Captured moments from our incredible adventures</p>
+            </div>
+            <div class="gallery-grid-new">
+                <div class="gallery-item-new" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=500" alt="Gallery 1">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <i class="fas fa-search-plus"></i>
+                            <p>Scenic Landscapes</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item-new" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=500" alt="Gallery 2">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <i class="fas fa-search-plus"></i>
+                            <p>Nature Exploration</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item-new" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=500" alt="Gallery 3">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <i class="fas fa-search-plus"></i>
+                            <p>Beach Adventures</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item-new" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=500" alt="Gallery 4">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <i class="fas fa-search-plus"></i>
+                            <p>Mountain Views</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item-new" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500" alt="Gallery 5">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <i class="fas fa-search-plus"></i>
+                            <p>Wildlife Encounters</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item-new" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500" alt="Gallery 6">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <i class="fas fa-search-plus"></i>
+                            <p>Coastal Beauty</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-wrapper">
+            <div class="contact-info-section" data-aos="fade-right">
+                <div class="contact-info-content">
+                    <div class="section-label light">GET IN TOUCH</div>
+                    <h2 class="section-heading light">Let's Start Your Adventure</h2>
+                    <p class="contact-intro">Have questions? We're here to help you plan the perfect Guyana experience.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Call Us</h4>
+                                <p>+1 592 231-8618</p>
+                                <p>+1 592 666-2471</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Email Us</h4>
+                                <p>explore@wanderlustadventuresgy.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Visit Us</h4>
+                                <p>161 Lamaha and Waterloo Streets</p>
+                                <p>Georgetown, Guyana</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-new">
+                        <h4>Follow Us</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-tripadvisor"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-section" data-aos="fade-left">
+                <form class="contact-form-new">
+                    <h3>Send Us a Message</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        
+        <div class="footer-content-new">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col-new">
+                        <div class="footer-logo">
+                            <div class="logo-icon">
+                                <i class="fas fa-compass"></i>
+                            </div>
+                            <div class="logo-text">
+                                <span class="logo-main">WANDERLUST</span>
+                                <span class="logo-sub">Adventures</span>
+                            </div>
+                        </div>
+                        <p class="footer-description">Your Journey To Guyana Starts With Us. We provide customized private tours, shore excursions, and transportation services.</p>
+                        <div class="footer-social">
+                            <a href="#" class="footer-social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="footer-social-link"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="footer-social-link"><i class="fab fa-tripadvisor"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col-new">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="#tours"><i class="fas fa-chevron-right"></i> Our Tours</a></li>
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                            <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col-new">
+                        <h3>Popular Tours</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> City Tours</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Waterfall Adventures</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Nature Expeditions</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> River Excursions</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Cultural Tours</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col-new">
+                        <h3>Newsletter</h3>
+                        <p class="newsletter-text">Subscribe to get latest updates and special offers</p>
+                        <form class="newsletter-form-new">
+                            <div class="newsletter-input-wrapper">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" placeholder="Enter your email">
+                            </div>
+                            <button type="submit" class="newsletter-btn">
+                                <span>Subscribe</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div class="footer-bottom-new">
+                    <div class="footer-bottom-content">
+                        <p>&copy; 2026 Wanderlust Adventures GY. All Rights Reserved.</p>
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy Policy</a>
+                            <span>•</span>
+                            <a href="#">Terms of Service</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
